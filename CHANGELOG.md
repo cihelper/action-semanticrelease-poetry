@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.4](https://github.com/cihelper/action-semanticrelease-poetry/compare/v1.3.3...v1.3.4) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update actions ([83a0db0](https://github.com/cihelper/action-semanticrelease-poetry/commit/83a0db0f1910cc5698d9c445d2b791f79645530f))
+
 ## [1.3.3](https://github.com/cihelper/action-semanticrelease-poetry/compare/v1.3.2...v1.3.3) (2023-11-03)
 
 
