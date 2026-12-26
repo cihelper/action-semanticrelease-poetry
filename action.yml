@@ -62,7 +62,7 @@ runs:
   steps:
     - name: Setup Python
       if: ${{ inputs.python-version }}
-      uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6
+      uses: actions/setup-python@v7
       with:
         python-version: "${{ inputs.python-version }}"
     - name: Setup Poetry
@@ -75,7 +75,7 @@ runs:
       run: "echo version=$(npm view @cihelper/semanticrelease-preset-poetry dependencies.semantic-release) >> $GITHUB_OUTPUT"
     - name: Run semantic-release
       id: semantic-release
-      uses: cycjimmy/semantic-release-action@b12c8f6015dc215fe37bc154d4ad456dd3833c90 # v6.0.0
+      uses: cycjimmy/semantic-release-action@v8
       env:
         GITHUB_TOKEN: ${{ inputs.github-token }}
         PYPI_TOKEN: ${{ inputs.pypi-token }}
